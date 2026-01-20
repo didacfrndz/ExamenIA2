@@ -156,3 +156,135 @@ main{
     flex-direction: column;
     align-items: center; 
 }
+.seccion3 img{
+    width: 360px;
+    height: 578px;
+    border-radius: 16px;
+}
+.seccion3Textos{
+   width: 360px;
+   height: 478px;
+   display: flex;
+   flex-direction: column;
+   gap: 26px;
+}
+.seccion3Titulo{
+    width: 360px;
+    height: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 16px;
+}
+.seccion3Titulo h2{
+    font-family: 'Poppins', sans-serif;
+    font-size: 39.7px;
+    font-weight: 600;
+    color: #2B2B2B;
+    line-height: 49px;
+    text-align: center;
+}
+.seccion3Titulo p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #2A2A2A;
+    line-height: 24px;
+    text-align: center;
+    margin-top: 20px;
+}
+.seccion3Flor{
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+.florTexto{
+    width: 360px;
+    height: 52px;
+    display: flex;
+    gap: 23px;
+}
+.florTexto img{
+    width: 52px;
+    height: 52px;
+    border-radius: 2px;
+}
+.florTexto p{
+    width: 285px;
+    height: 52px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #285E67;
+    line-height: 24px;
+    text-align: left;
+}
+
+/*seccion4*/
+.seccion4{
+    width: 360px;
+    margin: 80px auto 0;
+    border-radius: 12px;
+    padding: 64px 0;
+    gap: 85px;
+    background-color:#F4F4F4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.TituloSect4{
+    width: 362px;
+    height: 99px;
+    padding-top: 11px;
+}
+
+.TituloSect4 h2{
+    font-family: 'Poppins', sans-serif;
+    font-size: 39.7px;
+    font-weight: 600;
+    color: #2B2B2B;
+    line-height: 49px;
+    text-align: center;
+    margin: 0;
+}
+
+/* ✅ CONTENEDOR CORRECTO */
+.contenedoresSect4{
+    width: 359px;
+    display: flex;
+    flex-direction: column;
+    gap: 85px;
+    align-items: center;
+}
+
+/* ✅ ITEM */
+.contenedorSect4{
+    width: 359px;
+    display: flex;
+    flex-direction: column;
+    gap: 69px;
+    align-items: center;
+}
+
+.contenedorSect4 img{
+    width: 58px;
+    height: 57px;
+    border-radius: 9px;
+}
+
+.contenedorSect4 div{
+    width: 281px;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedorSect4 p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #2A2A2A;
+    line-height: 24px;
+    text-align: center;
+    margin: 0;
+}
