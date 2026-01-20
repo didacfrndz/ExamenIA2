@@ -1,0 +1,158 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    width: 430px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* HEADER */
+.header{
+    width: 360px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* MAIN */
+main{
+    width: 360px;
+    margin: 0 auto;
+}
+
+/* TEXTO PRINCIPAL */
+.primerTexto{
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.primerTexto h1{
+    font-family: 'Poppins', sans-serif;
+    font-size: 37.9px;
+    color: #2A2A2A;
+    font-weight: 600;
+    line-height: 47px;
+    width: 360px;
+}
+
+.primerTexto p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: #2A2A2A;
+    line-height: 24px;
+    margin-top: 20px;
+}
+
+/* BOTÓN Y FOTOS */
+.seccionBtnYfotos{
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 56px;
+    margin-top: 40px;
+}
+
+.btnComenzar{
+   background-color: #285E67;
+   width: 211px;
+   height: 56px;
+   border-radius: 67px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.btnComenzar p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 21.33px;
+    font-weight: 600;
+    color: white;
+}
+
+/* FOTOS */
+.fotos{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.foto{
+    width: 356px;
+    height: 391px;
+    border-radius: 16px;
+}
+
+/*Seccion2*/
+.seccion2{
+    width: 360px;
+    height: 654px;
+    margin: 0 auto;                 /* ✅ centra la sección */
+    border-radius: 12px;
+    padding: 64px 0;                /* ❌ quitamos padding lateral */
+    gap: 85px;
+    background-color:#F4F4F4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;            /* ✅ centra el contenido */
+}
+.tituloSect2{
+    width: 360px;
+    display: flex;
+    justify-content: center;        /* ✅ centra el título */
+}
+
+.tituloSect2 h2{
+    width: 358px;
+    height: 106px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 39.7px;
+    font-weight: 600;
+    color: #2B2B2B;
+    line-height: 53px;
+    text-align: center;
+}
+.contenedorSect2{
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    align-items: center;            /* ✅ centra los bloques */
+}
+.contenedor{
+    width: 356px;
+    height: 188px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;            /* ✅ centra icono y texto */
+    text-align: center;
+}
+.contenedor img{
+    width: 58px;
+    height: 57px;
+    border-radius: 9px;
+}
+
+/*seccion3*/
+.seccion3{
+    width: 360px;
+    height: 1081px;
+    margin: 0 auto;                 /* ✅ centra la sección */
+    padding: 64px 0;                /* ❌ quitamos padding lateral */
+    gap: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
